@@ -21,15 +21,15 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Fraunces",
+      provider: fontProviders.google(),
       cssVariable: "--font-fraunces",
       weights: [400, 600],
       styles: ["normal"],
     },
     {
-      provider: fontProviders.google(),
       name: "Montserrat",
+      provider: fontProviders.google(),
       cssVariable: "--font-montserrat",
       weights: [400],
       styles: ["normal"],
